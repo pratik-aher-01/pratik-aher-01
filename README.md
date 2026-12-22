@@ -1,6 +1,6 @@
 <img src="./assets/pratik-aher.svg" width="100%" alt="Pratik Aher · AI systems · Independent builder · Research, engineering and product design" />
 
-I’m Pratik, an AI & Data Science student in Maharashtra, India. I build software to explore how AI systems work and where they can earn a place in someone’s daily routine.
+I build **AI systems in Python**. My work spans model routing, document retrieval and real-time computer vision. I use FastAPI to serve models and TypeScript to build the interfaces people use to test them.
 
 **What’s the smallest model that can do the job well?** That’s the question behind my current experiments with routing requests between local and cloud models. I’m interested in where a cheaper route starts costing the user time through retries, slow responses or answers they have to fix.
 
@@ -43,12 +43,12 @@ A [study assistant](https://github.com/pratik-aher-01/AKIRA-Study-Assistant), a 
 
 <br />
 
-<img src="./assets/skyline.svg" width="100%" alt="Contribution skyline for 26 completed weeks, ending 19 December 2026. Each lit floor represents one active day." />
+<img src="./assets/skyline.svg" width="100%" alt="Contribution skyline for the last 26 completed weeks. Each lit floor represents one active day." />
 
-<sub>One tower per week. Each lit floor marks one day with contributions. [View source data](https://github.com/pratik-aher-01/pratik-aher-01/blob/bc72a8862c9bb64c64f7ded5c11a799b79b68986/metrics.svg)</sub>
+<sub>Updated weekly. One tower per week. Each lit floor marks one day with contributions. [View source data](https://github.com/pratik-aher-01/pratik-aher-01/blob/main/metrics.svg)</sub>
 
 ## Let’s connect
 
-I’m open to remote AI engineering internships and collaborations with early-stage teams. If you’re deciding which parts of a workflow to automate, I’d love to hear what you’ve tried.
+I’m studying AI & Data Science in Maharashtra, India, and I’m open to **remote AI engineering internships**. I’d especially like to work on model evaluation, inference or retrieval.
 
 [Start a public conversation](https://github.com/pratik-aher-01/pratik-aher-01/issues/new?title=Collaboration%20idea) · [Browse repositories](https://github.com/pratik-aher-01?tab=repositories)
