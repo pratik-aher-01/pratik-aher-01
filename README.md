@@ -1,140 +1,31 @@
-<div align="center">
+<img src="./assets/pratik-aher.svg" width="100%" alt="Pratik Aher — AI and Product Engineering" />
 
-<img src="./assets/minimal-header.svg" width="100%" alt="Animated Pratik Aher profile header" />
+I’m an AI &amp; Data Science student in Maharashtra, India. I build tools that help people decide **what needs their attention next**, from a hackathon submission worth a closer look to a moment buried in hours of video.
 
-<br/>
+The business question I keep coming back to is simple. **Would someone use this again next week?**
 
-<a href="https://github.com/pratik-aher-01">
-<img src="https://img.shields.io/badge/GitHub-111827?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="https://github.com/pratik-aher-01?tab=followers">
-<img src="https://img.shields.io/github/followers/pratik-aher-01?style=flat-square&label=followers&color=334155" alt="Followers" />
-</a>
+## Selected projects
 
-</div>
+### [Judging Copilot](https://github.com/pratik-aher-01/Judging-Copilot) · Hackathon review
 
----
+When hundreds of projects land at the deadline, where should judges start? Judging Copilot reviews public repositories against a rubric and flags similar submissions for a second look.
 
-## About
+`Python` `Google ADK` `FastAPI` `Firestore`
 
-I'm **Pratik Aher**, an AI & Data Science engineer interested in the space between **intelligence, software, and products**.
+### [Eagle Eye](https://github.com/pratik-aher-01/Eagle-Eye) · Computer vision
 
-I learn by building things, taking them apart, understanding why they work, and rebuilding them better.
+A prototype that tracks body poses and distances between people in live video to flag possible conflicts for human review. It earned **third place at AI-THON 1.0**.
 
-My long-term direction:
+`YOLO` `OpenCV` `FastAPI` `React`
 
-**AI → Systems → Products**
+### [Persona](https://github.com/pratik-aher-01/Persona) · Browser agents
 
----
+I wanted to see what an AI agent was doing while it worked. Persona pairs a talking 3D avatar with a task list that shows the agent’s plan, progress, and results.
 
-## What I'm exploring
+`WebMCP` `VRM` · [Explore the architecture](https://github.com/pratik-aher-01/Persona/blob/main/docs/ARCHITECTURE.md)
 
-- **AI / ML** — machine learning, deep learning, NLP, computer vision
-- **AI systems** — LLMs, RAG, agents, tool use, MCP
-- **Software engineering** — backend, APIs, databases, system design
-- **Product engineering** — turning technical ideas into useful software
+## Work with me
 
----
+I’m open to **remote AI engineering internships** and collaborations with early-stage teams. If your team spends hours on a repetitive review process, I’d love to hear how you handle it today.
 
-## Stack
-
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=python,cpp,java,ts,js&theme=dark" />
-
-<br/><br/>
-
-**AI / Data**
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" />
-
-<br/><br/>
-
-**Web / Backend**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi&theme=dark" />
-
-<br/><br/>
-
-**Data / Infrastructure**
-
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,docker,git,github,vercel&theme=dark" />
-
-</div>
-
----
-
-## How I work
-
-<div align="center">
-
-**BUILD → BREAK → UNDERSTAND → REBUILD → SHIP**
-
-</div>
-
-I care more about understanding a system than collecting technologies.
-
-Less tutorial-hopping.  
-More experiments.  
-More real systems.  
-More shipping.
-
----
-
-## GitHub
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=pratik-aher-01&show_icons=true&hide_title=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true&cache_seconds=1800" alt="GitHub statistics" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pratik-aher-01&layout=compact&hide_border=true&theme=transparent&langs_count=7&cache_seconds=1800" alt="Top languages" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=pratik-aher-01&bg_color=00000000&color=64748b&line=334155&point=7dd3fc&area=true&hide_border=true" width="95%" alt="GitHub activity graph" />
-
-</div>
-
----
-
-## Contributions
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pratik-aher-01/pratik-aher-01/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pratik-aher-01/pratik-aher-01/output/github-snake.svg" />
-  <img src="https://raw.githubusercontent.com/pratik-aher-01/pratik-aher-01/output/github-snake.svg" alt="GitHub contribution snake animation" />
-</picture>
-
-</div>
-
----
-
-## Principles
-
-<div align="center">
-
-`FUNDAMENTALS` · `CURIOSITY` · `EXPERIMENTS` · `SYSTEMS` · `SHIPPING`
-
-</div>
-
-No inflated claims.  
-No filler projects.  
-When something is genuinely worth showing, it belongs here.
-
----
-
-<div align="center">
-
-<a href="https://github.com/pratik-aher-01">
-<img src="https://img.shields.io/badge/BUILD_WITH_ME-111827?style=for-the-badge&logo=github&logoColor=white" alt="Build with me" />
-</a>
-
-<br/><br/>
-
-<img src="./assets/footer.svg" width="100%" alt="Animated profile footer" />
-
-</div>
+[Start a public conversation](https://github.com/pratik-aher-01/pratik-aher-01/issues/new?title=Collaboration%20idea) · [Browse my repositories](https://github.com/pratik-aher-01?tab=repositories)
