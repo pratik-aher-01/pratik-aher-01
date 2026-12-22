@@ -1,31 +1,25 @@
 <img src="./assets/pratik-aher.svg" width="100%" alt="Pratik Aher — AI and Product Engineering" />
 
-I’m an AI &amp; Data Science student in Maharashtra, India. I build tools that help people decide **what needs their attention next**, from a hackathon submission worth a closer look to a moment buried in hours of video.
+I’m Pratik, an AI & Data Science student in Maharashtra, India. I learn by building software, testing my assumptions, and sharing what I figure out along the way.
 
-The business question I keep coming back to is simple. **Would someone use this again next week?**
+I’m especially interested in **how AI systems make decisions**. When a model gives a bad answer, I want to trace it back through the code. Did we retrieve the wrong context? Pick the wrong model? Ask it to do something a few lines of Python could handle better?
 
-## Selected projects
+## What I’m exploring
 
-### [Judging Copilot](https://github.com/pratik-aher-01/Judging-Copilot) · Hackathon review
+- **Model routing** — How much speed and cost can I save by sending simpler tasks to smaller models?
+- **Retrieval** — How can I tell when the documents don’t contain enough evidence to answer a question?
+- **Product design** — Which part of someone’s daily work is frustrating enough that they’d pay to make it easier?
 
-When hundreds of projects land at the deadline, where should judges start? Judging Copilot reviews public repositories against a rubric and flags similar submissions for a second look.
+I’ve built a [study assistant](https://github.com/pratik-aher-01/AKIRA-Study-Assistant), a [computer vision prototype](https://github.com/pratik-aher-01/Eagle-Eye), and a [real-time chess app](https://github.com/pratik-aher-01/labchess).
 
-`Python` `Google ADK` `FastAPI` `Firestore`
+## Tools I use
 
-### [Eagle Eye](https://github.com/pratik-aher-01/Eagle-Eye) · Computer vision
+**AI & data**  ·  Python, PyTorch, scikit-learn, OpenCV  
+**Backend**  ·  FastAPI, PostgreSQL, SQLite, Docker  
+**Frontend**  ·  TypeScript, React, Next.js
 
-A prototype that tracks body poses and distances between people in live video to flag possible conflicts for human review. It earned **third place at AI-THON 1.0**.
+---
 
-`YOLO` `OpenCV` `FastAPI` `React`
-
-### [Persona](https://github.com/pratik-aher-01/Persona) · Browser agents
-
-I wanted to see what an AI agent was doing while it worked. Persona pairs a talking 3D avatar with a task list that shows the agent’s plan, progress, and results.
-
-`WebMCP` `VRM` · [Explore the architecture](https://github.com/pratik-aher-01/Persona/blob/main/docs/ARCHITECTURE.md)
-
-## Work with me
-
-I’m open to **remote AI engineering internships** and collaborations with early-stage teams. If your team spends hours on a repetitive review process, I’d love to hear how you handle it today.
+I’m open to **remote AI engineering internships** and collaborations with early-stage teams.
 
 [Start a public conversation](https://github.com/pratik-aher-01/pratik-aher-01/issues/new?title=Collaboration%20idea) · [Browse my repositories](https://github.com/pratik-aher-01?tab=repositories)
