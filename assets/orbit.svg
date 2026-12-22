@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 320" width="1080" height="320" role="img">
+<title>AI skill map | machine learning, vision, backend systems and product interfaces</title>
+<style>
+svg{background:#f5f7fa;color:#10151e;fill:currentColor;font-family:Arial,Helvetica,sans-serif}
+.bg{fill:#f5f7fa}.accent{fill:#006c88}.line{stroke:#0087a4}.muted{fill:#485767}
+@media(prefers-color-scheme:dark){svg{background:#090d13;color:#eff4fa}.bg{fill:#090d13}.accent{fill:#69eaff}.line{stroke:#69eaff}.muted{fill:#a6b3c4}}
+.mono{font-family:monospace;letter-spacing:2px}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes flow{to{stroke-dashoffset:-300}}
+@keyframes pulse{to{opacity:.3}}
+.spin{animation:spin 48s linear infinite}
+.flow{animation:flow 4s linear infinite}
+.pulse{animation:pulse 2.5s ease-in-out infinite alternate}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect class="bg" width="1080" height="320"/>
+<g transform="translate(276 166)"><ellipse rx="77" ry="42.35" stroke="currentColor" opacity=".29" fill="none"/><g transform="scale(1 .55)"><g class="spin" style="animation-duration:22s"><g transform="translate(-17.5 75.0) scale(1 1.818)"><g class="spin" style="animation-duration:22s;animation-direction:reverse"><circle cx="0.0" cy="0.0" r="15" class="accent"/><text x="0" y="6" font-size="17" class="bg" text-anchor="middle" font-weight="bold">1</text>
+</g></g></g></g><ellipse rx="127" ry="69.85000000000001" stroke="currentColor" opacity=".29" fill="none"/><g transform="scale(1 .55)"><g class="spin" style="animation-duration:33s"><g transform="translate(-98.9 -79.7) scale(1 1.818)"><g class="spin" style="animation-duration:33s;animation-direction:reverse"><circle cx="0.0" cy="0.0" r="15" class="accent"/><text x="0" y="6" font-size="17" class="bg" text-anchor="middle" font-weight="bold">2</text>
+</g></g></g></g><ellipse rx="178" ry="97.9" stroke="currentColor" opacity=".29" fill="none"/><g transform="scale(1 .55)"><g class="spin" style="animation-duration:44s"><g transform="translate(154.2 -88.9) scale(1 1.818)"><g class="spin" style="animation-duration:44s;animation-direction:reverse"><circle cx="0.0" cy="0.0" r="15" class="accent"/><text x="0" y="6" font-size="17" class="bg" text-anchor="middle" font-weight="bold">3</text>
+</g></g></g></g><ellipse rx="227" ry="124.85000000000001" stroke="currentColor" opacity=".29" fill="none"/><g transform="scale(1 .55)"><g class="spin" style="animation-duration:55s"><g transform="translate(180.7 137.4) scale(1 1.818)"><g class="spin" style="animation-duration:55s;animation-direction:reverse"><circle cx="0.0" cy="0.0" r="15" class="accent"/><text x="0" y="6" font-size="17" class="bg" text-anchor="middle" font-weight="bold">4</text>
+</g></g></g></g><circle cx="0.0" cy="0.0" r="39" class="line pulse" stroke-width="1" fill="none"/><circle cx="0.0" cy="0.0" r="31" /><text x="-15" y="9" font-size="27" class="bg" font-weight="bold">AI</text>
+</g><text x="512" y="48" font-size="19" class="mono accent" >01</text>
+<text x="560" y="48" font-size="25" class="" font-weight="bold">Machine learning</text>
+<text x="560" y="76" font-size="22" class="muted" >Python, PyTorch, scikit-learn</text>
+<text x="512" y="121" font-size="19" class="mono accent" >02</text>
+<text x="560" y="121" font-size="25" class="" font-weight="bold">Computer vision</text>
+<text x="560" y="149" font-size="22" class="muted" >OpenCV, YOLO, pose estimation</text>
+<text x="512" y="194" font-size="19" class="mono accent" >03</text>
+<text x="560" y="194" font-size="25" class="" font-weight="bold">Backend systems</text>
+<text x="560" y="222" font-size="22" class="muted" >FastAPI, SQLite, Docker</text>
+<text x="512" y="267" font-size="19" class="mono accent" >04</text>
+<text x="560" y="267" font-size="25" class="" font-weight="bold">Product interfaces</text>
+<text x="560" y="295" font-size="22" class="muted" >TypeScript, React, Next.js</text>
+
+</svg>
