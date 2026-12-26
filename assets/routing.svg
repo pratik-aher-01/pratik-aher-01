@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="264" viewBox="0 0 1080 264" role="img">
+<title>Pratik Aher · AI systems · Model routing, retrieval and vision</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#091526"/><stop offset="1" stop-color="#102e40"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.2" fill="#89dcde" opacity=".25"/></pattern>
+</defs>
+<rect width="1080" height="264" rx="18" fill="url(#bg)"/>
+<rect x="600" width="468" height="264" fill="url(#grid)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<path stroke="#5de6cd" stroke-width="4" d="M52 52h38"/>
+<text x="105" y="59" fill="#74f1d7" font-size="19" letter-spacing="4" font-weight="bold">AI SYSTEMS</text>
+<text x="46" y="157" font-size="94" letter-spacing="-4" font-weight="bold" fill="#f6fbff">Pratik Aher</text>
+<text x="52" y="214" font-size="26" fill="#c2d9eb">Model routing  ·  Retrieval  ·  Computer vision</text>
+</g>
+<g fill="none" stroke-width="5" stroke-linecap="round">
+<path stroke="#5de6cd" d="M636 132H756C826 132 798 60 864 60H1008"/>
+<path stroke="#889aff" d="M756 132C826 132 798 204 864 204H1008"/>
+<path stroke="#64889e" stroke-dasharray="2 12" d="M756 132H1008"/>
+<g fill="#102638">
+<circle cx="636" cy="132" r="11" stroke="#5de6cd"/>
+<path d="M756 104l28 28-28 28-28-28Z" stroke="#edfaff"/>
+<circle cx="1008" cy="60" r="12" stroke="#5de6cd"/>
+<circle cx="1008" cy="204" r="12" stroke="#889aff"/>
+<circle cx="1008" cy="132" r="9" stroke="#64889e"/>
+</g></g>
+<circle cx="756" cy="132" r="7" fill="#5de6cd"/>
+</svg>
