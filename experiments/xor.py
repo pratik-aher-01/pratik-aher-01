@@ -49,14 +49,14 @@ def plot(snapshots):
     import matplotlib.pyplot as plt
     from matplotlib.colors import LinearSegmentedColormap
 
-    teal, orange = "#5cf1da", "#ffb365"
+    ice, blue = "#dcefff", "#75a5ff"
     palette = LinearSegmentedColormap.from_list(
-        "probability", ["#036b78", "#092732", "#ad5225"]
+        "probability", ["#284b68", "#020510", "#173cb1"]
     )
     axis = np.linspace(-0.32, 1.32, 151)
     xx, yy = np.meshgrid(axis, axis)
     grid = np.column_stack([xx.ravel(), yy.ravel()])
-    fig, panels = plt.subplots(1, 3, figsize=(12, 4.8), facecolor="#061b26")
+    fig, panels = plt.subplots(1, 3, figsize=(12, 4.8), facecolor="#010308")
     fig.subplots_adjust(left=0.03, right=0.97, top=0.82, bottom=0.17, wspace=0.12)
     for ax, (step, loss, weights) in zip(panels, snapshots):
         _, probabilities = predict(grid, weights)
@@ -64,15 +64,15 @@ def plot(snapshots):
         ax.contourf(xx, yy, z, levels=np.linspace(0, 1, 41), cmap=palette)
         ax.contour(xx, yy, z, levels=[0.5], colors="white", linewidths=1.8)
         for (x1, x2), target in zip(X, y.ravel()):
-            color = orange if target else teal
-            ax.scatter(x1, x2, s=720, c=color, edgecolor="#061b26", linewidth=1.8, zorder=3)
+            color = blue if target else ice
+            ax.scatter(x1, x2, s=720, c=color, edgecolor="#010308", linewidth=1.8, zorder=3)
             ax.text(x1, x2, str(int(target)), ha="center", va="center",
-                    color="#061b26", fontsize=16, weight="bold", zorder=4)
+                    color="#010308", fontsize=16, weight="bold", zorder=4)
         ax.set_aspect("equal")
         ax.set_axis_off()
         ax.set_title(f"Step {step}", color="white", fontsize=22, pad=12)
         ax.text(0.5, -0.13, f"Loss {loss:.3f}", transform=ax.transAxes,
-                color="#b7e4ee", fontsize=19, ha="center")
+                color="#a5c3ff", fontsize=19, ha="center")
     fig.savefig(Path(__file__).resolve().parents[1] / "assets" / "xor.png", dpi=150)
     plt.close(fig)
 

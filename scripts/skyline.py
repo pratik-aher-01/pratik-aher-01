@@ -18,9 +18,8 @@ for week in list(calendar)[-27:-1]:  # Exclude the current partial week
 header = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 220" width="1080" height="220" role="img">
 <title>Weekly active contribution days, oldest to newest | COUNTS</title>
 <style>
-svg{background:#f5f7fa;color:#10151e;fill:currentColor;font-family:Arial,Helvetica,sans-serif}
-.bg{fill:#f5f7fa}.accent{fill:#006c88}.line{stroke:#0087a4}.muted{fill:#485767}
-@media(prefers-color-scheme:dark){svg{background:#090d13;color:#eff4fa}.bg{fill:#090d13}.accent{fill:#69eaff}.line{stroke:#69eaff}.muted{fill:#a6b3c4}}
+svg{background:#010309;color:#274689;fill:currentColor;font-family:Arial,Helvetica,sans-serif}
+.bg{fill:#010309}.accent{fill:#9dc3ff}.line{stroke:#649fff}.muted{fill:#94aad1}
 .mono{font-family:monospace;letter-spacing:2px}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes flow{to{stroke-dashoffset:-300}}
@@ -43,7 +42,7 @@ for i, count in enumerate(counts):
         parts.append(f'<circle cx="{x+14}" cy="{y-8}" r="2" class="accent pulse"/>')
     for floor in range(count):
         delay = (i + floor) % 5 * 0.5
-        parts.append(f'<path d="M{x+5} {y+floor*18+9}h19" class="pulse" stroke="#80eaff" '
+        parts.append(f'<path d="M{x+5} {y+floor*18+9}h19" class="pulse" stroke="#b5d9ff" '
                      f'stroke-width="5" stroke-dasharray="4 3" style="animation-delay:-{delay}s" opacity=".82"/>')
 parts.append("</svg>\n")
 Path("assets/skyline.svg").write_text("\n".join(parts))

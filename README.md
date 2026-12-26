@@ -16,7 +16,7 @@ I’m **Pratik**, an AI & Data Science student in Maharashtra, India. I’m lear
 
 **Can five hidden neurons learn XOR?** The output should be 1 when the two inputs differ and 0 when they match. A single straight line can’t separate the opposite corners. The network in the banner uses five hidden units with a tanh activation to bend the boundary.
 
-<img src="./assets/xor.png" width="100%" alt="XOR training at steps 0, 100 and 500. The decision boundary separates both orange ones from both teal zeros by step 100. Training loss falls from 0.694 to 0.009." />
+<img src="./assets/xor.png" width="100%" alt="XOR training at steps 0, 100 and 500. The decision boundary separates the two 1s from the two 0s by step 100. Training loss falls from 0.694 to 0.009." />
 
 Each dot shows the correct answer. The white line is where the model gives each class a 50% chance. **By step 100, all four training examples are correct.** The loss keeps falling as the predictions become more confident.
 
