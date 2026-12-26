@@ -1,54 +1,48 @@
-<img src="./assets/pratik-aher.svg" width="100%" alt="Pratik Aher · AI systems · Independent builder · Research, engineering and product design" />
+<img src="./assets/routing.svg" width="100%" alt="Pratik Aher — AI systems, model routing, retrieval and computer vision" />
 
-I build **AI systems in Python**. My work spans model routing, document retrieval and real-time computer vision. I use FastAPI to serve models and TypeScript to build the interfaces people use to test them.
+**AI & Data Science student** · Maharashtra, India · **Open to remote AI engineering internships**
 
-**What’s the smallest model that can do the job well?** That’s the question behind my current experiments with routing requests between local and cloud models. I’m interested in where a cheaper route starts costing the user time through retries, slow responses or answers they have to fix.
+I build AI tools in Python, from a study assistant that decides when to search the web to a computer vision prototype that tracks movement in real time. I’m especially interested in retrieval, inference and model evaluation.
 
-## How I build
+[Start a public conversation](https://github.com/pratik-aher-01/pratik-aher-01/issues/new?title=Collaboration%20idea) &nbsp; · &nbsp; [Browse all repositories](https://github.com/pratik-aher-01?tab=repositories)
 
-- **Start with the person doing the work.** Watch where they lose time before choosing what to automate.
-- **Test the simplest approach first.** Give a few lines of Python a fair shot against the model.
-- **Write down what changed my mind.** Share the failed assumption alongside the fix.
+## Selected projects
 
-<img src="./assets/orbit.svg" width="100%" alt="AI skills map. Machine learning with Python, PyTorch and scikit-learn. Computer vision with OpenCV and YOLO. Backend systems with FastAPI, SQLite and Docker. Interfaces with TypeScript, React and Next.js." />
+### [Akira](https://github.com/pratik-aher-01/AKIRA-Study-Assistant) · AI study assistant
 
-## Developer console
+Built a question-answering tool for lecture notes, PDFs and slides. It checks how closely the retrieved passages match the question before choosing between the student’s notes and a web search. Each answer identifies which source it used.
 
-<details>
-<summary><code>$ inspect --experiments</code> &nbsp; Research questions</summary>
+`Python` `FastAPI` `ChromaDB` `Next.js` &nbsp; [See how Akira selects a source →](https://github.com/pratik-aher-01/AKIRA-Study-Assistant/blob/main/backend/app/core/rag.py)
 
-| Area | What I want to test |
+### [Eagle Eye](https://github.com/pratik-aher-01/Eagle-Eye) · Real-time computer vision
+
+Developed a prototype that tracks body positions in video. It uses pose landmarks to flag sudden movements and changes in posture or distance between people for review.
+
+`Python` `YOLO` `OpenCV` `PyTorch` &nbsp; [Explore the pose estimator →](https://github.com/pratik-aher-01/Eagle-Eye/blob/main/backend/core/pose_estimator.py)
+
+### [LabChess](https://github.com/pratik-aher-01/labchess) · Multiplayer chess
+
+Built live multiplayer games and single-player practice against Stockfish. Fixed a permissions bug that allowed spectators to end a game.
+
+`JavaScript` `Firebase` `Stockfish` &nbsp; [Review the security tests →](https://github.com/pratik-aher-01/labchess/blob/main/test/security_rules.test.js)
+
+## Current research
+
+**When does a smaller model actually save time?** I’m testing whether a lightweight classifier can route requests between local and cloud models. Alongside cost and latency, I’m interested in how often people retry a request and how much time they spend fixing the answer.
+
+## Technical skills
+
+| Area | Tools |
 | --- | --- |
-| Routing | Can a lightweight classifier choose a model as reliably as a larger one? |
-| Retrieval | When the source material is incomplete, can the system recognise which part of a question it can answer? |
-| Product design | If a tool saves five minutes of work, how much of that time goes back into checking its output? |
-
-</details>
+| Machine learning & vision | Python, PyTorch, scikit-learn, OpenCV, YOLO |
+| APIs & data | FastAPI, SQLite, ChromaDB, Docker |
+| Interfaces | TypeScript, React, Next.js |
 
 <details>
-<summary><code>$ git log --oneline</code> &nbsp; Personal changelog</summary>
+<summary>Contribution skyline · 26 weeks</summary>
 
-- **Dec 2026** · Started comparing local and cloud models for different types of requests.
-- **Aug 2026** · Fixed a [LabChess](https://github.com/pratik-aher-01/labchess) bug that let spectators end a game.
-- **Jul 2026** · Documented how [Akira](https://github.com/pratik-aher-01/AKIRA-Study-Assistant) retrieves answers from study material.
+<img src="./assets/skyline.svg" width="100%" alt="Weekly GitHub activity. Each tower represents a week and each lit floor represents one active day." />
 
-</details>
-
-<details>
-<summary><code>$ ls builds/</code> &nbsp; Things I’ve built</summary>
-
-A [study assistant](https://github.com/pratik-aher-01/AKIRA-Study-Assistant), a [computer vision prototype](https://github.com/pratik-aher-01/Eagle-Eye) and a [multiplayer chess app](https://github.com/pratik-aher-01/labchess).
+<sub>One tower per week. Each lit floor marks a day with contributions.</sub>
 
 </details>
-
-<br />
-
-<img src="./assets/skyline.svg" width="100%" alt="Contribution skyline for the last 26 completed weeks. Each lit floor represents one active day." />
-
-<sub>Updated weekly. One tower per week. Each lit floor marks one day with contributions. [View source data](https://github.com/pratik-aher-01/pratik-aher-01/blob/main/metrics.svg)</sub>
-
-## Let’s connect
-
-I’m studying AI & Data Science in Maharashtra, India, and I’m open to **remote AI engineering internships**. I’d especially like to work on model evaluation, inference or retrieval.
-
-[Start a public conversation](https://github.com/pratik-aher-01/pratik-aher-01/issues/new?title=Collaboration%20idea) · [Browse repositories](https://github.com/pratik-aher-01?tab=repositories)
