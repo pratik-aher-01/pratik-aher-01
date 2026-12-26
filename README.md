@@ -1,42 +1,54 @@
-<img src="./assets/routing.svg" width="100%" alt="Pratik Aher — AI systems, model routing, retrieval and computer vision" />
+<img src="./assets/observatory.svg" width="100%" alt="Pratik Aher · AI systems · Retrieval, computer vision and inference" />
 
-**AI & Data Science student** · Maharashtra, India · **Open to remote AI engineering internships**
+I’m **Pratik**, an AI & Data Science student in Maharashtra, India. I build search tools and real-time vision systems in Python. Right now, I’m exploring when to send a request to a local model and when to use the cloud.
 
-I build AI tools in Python, from a study assistant that decides when to search the web to a computer vision prototype that tracks movement in real time. I’m especially interested in retrieval, inference and model evaluation.
+**Open to remote AI engineering internships**
 
-[Start a public conversation](https://github.com/pratik-aher-01/pratik-aher-01/issues/new?title=Collaboration%20idea) &nbsp; · &nbsp; [Browse all repositories](https://github.com/pratik-aher-01?tab=repositories)
+[Start a public conversation](https://github.com/pratik-aher-01/pratik-aher-01/issues/new?title=Collaboration%20idea) · [All repositories](https://github.com/pratik-aher-01?tab=repositories)
 
-## Selected projects
+## Selected work
 
-### [Akira](https://github.com/pratik-aher-01/AKIRA-Study-Assistant) · AI study assistant
+<a href="https://github.com/pratik-aher-01/AKIRA-Study-Assistant"><img src="./assets/work-1.svg" width="100%" alt="Akira · AI study assistant" /></a>
 
-Built a question-answering tool for lecture notes, PDFs and slides. It checks how closely the retrieved passages match the question before choosing between the student’s notes and a web search. Each answer identifies which source it used.
+When should a study assistant look beyond your notes? I built Akira to check how closely passages from PDFs and slides match a question. If the match is weak, it searches the web and tells you which source it used.
 
-`Python` `FastAPI` `ChromaDB` `Next.js` &nbsp; [See how Akira selects a source →](https://github.com/pratik-aher-01/AKIRA-Study-Assistant/blob/main/backend/app/core/rag.py)
+`Python` `FastAPI` `ChromaDB` `Next.js`
 
-### [Eagle Eye](https://github.com/pratik-aher-01/Eagle-Eye) · Real-time computer vision
+[Akira repository](https://github.com/pratik-aher-01/AKIRA-Study-Assistant) · [See how Akira selects a source →](https://github.com/pratik-aher-01/AKIRA-Study-Assistant/blob/main/backend/app/core/rag.py)
 
-Developed a prototype that tracks body positions in video. It uses pose landmarks to flag sudden movements and changes in posture or distance between people for review.
+<a href="https://github.com/pratik-aher-01/Eagle-Eye"><img src="./assets/work-2.svg" width="100%" alt="Eagle Eye · Computer vision" /></a>
 
-`Python` `YOLO` `OpenCV` `PyTorch` &nbsp; [Explore the pose estimator →](https://github.com/pratik-aher-01/Eagle-Eye/blob/main/backend/core/pose_estimator.py)
+I built a prototype that tracks people in live video. It uses landmarks such as wrists and shoulders to flag changes in posture, movement and distance between people for review.
 
-### [LabChess](https://github.com/pratik-aher-01/labchess) · Multiplayer chess
+`Python` `YOLO` `OpenCV` `PyTorch`
 
-Built live multiplayer games and single-player practice against Stockfish. Fixed a permissions bug that allowed spectators to end a game.
+[Eagle Eye repository](https://github.com/pratik-aher-01/Eagle-Eye) · [Explore the pose estimator →](https://github.com/pratik-aher-01/Eagle-Eye/blob/main/backend/core/pose_estimator.py)
 
-`JavaScript` `Firebase` `Stockfish` &nbsp; [Review the security tests →](https://github.com/pratik-aher-01/labchess/blob/main/test/security_rules.test.js)
+<a href="https://github.com/pratik-aher-01/labchess"><img src="./assets/work-3.svg" width="100%" alt="LabChess · Multiplayer chess" /></a>
 
-## Current research
+I built a chess app for live matches and practice against Stockfish. One bug let spectators end a match. I fixed the permissions so only players could end the game.
 
-**When does a smaller model actually save time?** I’m testing whether a lightweight classifier can route requests between local and cloud models. Alongside cost and latency, I’m interested in how often people retry a request and how much time they spend fixing the answer.
+`JavaScript` `Firebase` `Stockfish`
 
-## Technical skills
+[LabChess repository](https://github.com/pratik-aher-01/labchess) · [Review the security tests →](https://github.com/pratik-aher-01/labchess/blob/main/test/security_rules.test.js)
+
+## When does a smaller model actually save time?
+
+I’m testing whether a lightweight classifier can choose between local and cloud models. A quick answer can still slow someone down if they have to ask twice.
+
+> **My evaluation plan**<br>
+> Give both routes the same tasks. Compare inference cost and response time, then count retries and time how long it takes to edit each answer into something usable.
+
+<details>
+<summary><strong>Technical skills</strong></summary>
 
 | Area | Tools |
 | --- | --- |
 | Machine learning & vision | Python, PyTorch, scikit-learn, OpenCV, YOLO |
 | APIs & data | FastAPI, SQLite, ChromaDB, Docker |
 | Interfaces | TypeScript, React, Next.js |
+
+</details>
 
 <details>
 <summary>Contribution skyline · 26 weeks</summary>
